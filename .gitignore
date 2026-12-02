@@ -31,4 +31,4 @@ package-lock.json
 local
 
 # Generated for the npm package
-/homebridge-ui/public/accessory-types.js
+homebridge-ui/public/accessory-types.js
