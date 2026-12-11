@@ -8,7 +8,10 @@ const { init } = require('../lib/CMD4_DEVICE_TYPE_ENUM');
 // so the registry can be initialized outside a running Homebridge instance.
 const characteristics = new Proxy({}, { get: () => ({}) });
 const { properties } = init({}, {}, characteristics, {});
-const types = Object.values(properties).map(device => device.deviceName).sort();
+const types = Object.values(properties)
+                .filter(device => !device.deprecated)
+                .map(device => device.deviceName)
+                .sort();
 
 writeFileSync(
    join(__dirname, '../homebridge-ui/public/accessory-types.js'),
