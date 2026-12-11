@@ -4,6 +4,7 @@
 
 
 ## ChangeLog
+* <a href="#Whats-new-in-8-1-1">**Whats new in 8.1.1**</a>
 * <a href="#Whats-new-in-8-1-0">**Whats new in 8.1.0**</a>
 * <a href="#Whats-new-in-8-0-8">**Whats new in 8.0.8**</a>
 * <a href="#Whats-new-in-8-0-7">**Whats new in 8.0.7**</a>
@@ -99,6 +100,17 @@
 * <a href="#Whats-new-in-2-2">**Whats new in 2.2**</a>
 * <a href="#Whats-new-in-2-1">**Whats new in 2.1**</a>
 * <a href="#Whats-new-in-2-0">**Whats new in 2.0**</a>
+
+<a name="Whats-new-in-8-1-1">## Whats new in 8.1.1</a>
+#### 8.1.1 (2026-12-11)
+*  Pull request #157 Add a homebridge-UI settings For Cmd4.
+Note: This UI is limited. Modifying the config.json will still be required.
+
+##### Bug Fixes
+
+*  Generated UI devices should not include deprecated ones ([2dcf4914](https://github.com/ztalbot2000/homebridge-cmd4/commit/2dcf491495666ce6629606ce9189cabea54e30f3))
+*  Forgot to remove the slash after pointing it out myself. Doh! ([3ce8d6be](https://github.com/ztalbot2000/homebridge-cmd4/commit/3ce8d6bece158d2ac4b0f1add1a1826b5a421b28))
+
 
 <a name="Whats-new-in-8-1-0">## Whats new in 8.1.0</a>
 ### 8.1.0 (2026-11-20)
